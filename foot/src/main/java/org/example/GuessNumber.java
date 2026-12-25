@@ -10,15 +10,15 @@ public class GuessNumber {
         int attempts = 0;
         boolean guessed = false;
         
-        System.out.println("Угадайте чило от 1 до 100");
+        System.out.println("Отгадайте от 1 до 10");
         
         while (attempts < 10 && !guessed) {
-            System.out.print("Введите ваше число: ");
+            System.out.print("Введите число: ");
             int guess = in.nextInt();
             attempts++;
             
             if (guess < 1 || guess > 100) {
-                System.out.println("Число должно быть от 1 до 100");
+                System.out.println("Число от 1 до 100");
                 attempts--;
 
             } else if (guess < secret) {
@@ -28,9 +28,9 @@ public class GuessNumber {
                 System.out.println("Число меньше");
 
             } else {
-                System.out.println("Верно");
+                System.out.println("Так и есть");
 
-                System.out.println("Угадали за " + attempts + " попыток");
+                System.out.println("Вы угадали за " + attempts + " попыток");
                 guessed = true;
             }
         }
